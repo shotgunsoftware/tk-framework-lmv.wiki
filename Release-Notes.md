@@ -5,14 +5,14 @@ questions about a particular release, don't hesitate to contact our support team
 
 # v0.1.2
 
-* Added git-lfs support to repo
+* Added git-lfs support to repo to support large binaries shipped in this framework
 * Updated repo badges
 
 # v0.1.1
 
-* Updated to use v9.4.0 of translation libraries
+* Updated to use latest translation libraries, v9.4.0
 * Other maintenance upgrades
 
 # v0.1.0
 
-* Initial release
+* Initial release of tk-framework-lmv that creates an LMV viewable file from standard 3D formats, enabling them to be viewed in Autodesk's LMV Viewer. 
